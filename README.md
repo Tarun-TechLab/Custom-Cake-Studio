@@ -131,23 +131,30 @@ http://localhost/Custom-Cake-Studio/
 
 ## 📸 Screenshots
 
-> *(Screenshots can be added here later.)*
 
 ### Home Page
 
-![Home Page](screenshots/home.png)
+![Home Page]
+<img width="1580" height="729" alt="image" src="https://github.com/user-attachments/assets/044aefcd-52d8-4129-b15e-becd83d2a592" />
+
 
 ### Products Page
 
-![Products](screenshots/products.png)
+![Products]
+<img width="1583" height="714" alt="image" src="https://github.com/user-attachments/assets/cc11903a-12ec-4908-94df-0798b1409268" />
+
 
 ### Login Page
 
-![Login](screenshots/login.png)
+![Login]
+<img width="1583" height="728" alt="image" src="https://github.com/user-attachments/assets/28b8cafb-8c19-4085-a45e-397f4931e9ca" />
+
 
 ### Admin Panel
 
-![Admin](screenshots/admin.png)
+![Admin]
+<img width="1583" height="727" alt="image" src="https://github.com/user-attachments/assets/92851f0d-3911-4988-923a-077e874c97e3" />
+
 
 ---
 
@@ -186,7 +193,7 @@ GitHub:
 https://github.com/Tarun-TechLab
 
 LinkedIn:
-*(Add your LinkedIn profile here if you'd like.)*
+https://www.linkedin.com/in/sinhatarun2006/
 
 ---
 
