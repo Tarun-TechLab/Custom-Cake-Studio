@@ -1,0 +1,1017 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap");
+
+body {
+  padding-top: 60px; /* To account for fixed nav */
+}
+
+/*--------------------------------------Home Page--------------------------------------*/
+
+.menu {
+  background-color: #a3fffc;
+  padding: 13px 20px;
+  position: fixed;
+  top: 0;
+  width: 99%;
+  box-sizing: border-box;
+  z-index: 999;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.menu ul li {
+  display: inline-block;
+  padding: 10px 15px;
+  position: relative;
+  left: 0;
+}
+
+.menu ul li:hover {
+  cursor: pointer;
+}
+
+.menu ul li a {
+  font-size: 17px;
+  font-weight: bold;
+  font-family: "Edu NSW ACT Cursive", cursive;
+  text-decoration: none;
+  text-align: center;
+  color: #333333ad;
+  transition: color 0.3s ease;
+}
+
+.menu ul li a:hover {
+  color: #333333;
+}
+
+.user-info {
+    display: inline-block;
+    margin-left: 20px;
+    color: black;
+    font-weight: bold;
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+.logout-btn {
+    background-color: #dc3545;
+    position: inherit;
+    left: 318px;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-left: 20px;
+}
+
+.logout-btn:hover {
+    background-color: #c82333;
+}
+
+.homebase {
+  margin: auto;
+  width: 100%;
+  height: auto;
+  padding-top: 20px;
+  margin-top: -10px;
+  background-color: #ffe6f0;
+}
+
+/* ---------- Banner ---------- */
+
+.banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.slides {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+  z-index: 1;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+/* Slider Navigation */
+.slider-nav {
+  position: absolute;
+  top: 50%;
+  width: 97.5%;
+  display: flex;
+  justify-content: space-between;
+  transform: translateY(-50%);
+  padding: 0 20px;
+  z-index: 3;
+}
+
+.slider-nav button {
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid rgba(255, 182, 193, 0.3);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  color: #333;
+  display: flex;
+  align-items:center;
+  justify-content: center;
+}
+
+.slider-nav button:hover {
+  background: rgba(255, 182, 193, 0.95);
+  border-color: rgba(255, 182, 193, 0.8);
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Slider Dots */
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 3;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  border: 2px solid rgba(255, 182, 193, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #ffb6c1;
+  border-color: #ffb6c1;
+  transform: scale(1.3);
+  box-shadow: 0 0 10px rgba(255, 182, 193, 0.5);
+}
+
+.dot:hover {
+  background: rgba(255, 182, 193, 0.9);
+  border-color: rgba(255, 182, 193, 0.6);
+  transform: scale(1.2);
+}
+
+section {
+  padding: 60px 80px;
+  text-align: center;
+  background: #fff;
+}
+section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* ---------- Highlight Cards ---------- */
+.highlight-section {
+  background: #ffe6f0;
+  font-family: edu NSW ACT Cursive, cursive;
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  width: 220px;
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 0px;
+}
+
+.card h3 {
+  font-size: 22px;
+  font-family: edu NSW ACT Cursive, cursive;
+  color: #444;
+}
+
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.card-link:hover .card {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Why Choose Us ---------- */
+.why-choose-section {
+  background: white;
+  font-family: edu NSW ACT Cursive, cursive;
+}
+
+.why-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.why-box {
+  background: bisque;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.why-box span {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.why-box p {
+  font-size: 22px;
+  font-weight: bolder;
+  font-family: edu NSW ACT Cursive, cursive;
+  color: #555;
+}
+
+/*--------------------------------------Gallery--------------------------------------*/
+
+.gallerybase{
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffe6f0;
+}
+
+.gallery-section h2{
+  font-family: edu NSW ACT Cursive, cursive;
+  text-decoration: underline 2px;
+}
+
+.gallery-section {
+    background: #fff0f5;
+    text-align: center;
+    font-family: edu NSW ACT Cursive, cursive;
+}
+/* Gallery grid */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/*--------------------------------------Contact us--------------------------------------*/
+
+.contactbase{
+  margin: auto;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffcde19b;
+  border: 3px solid #333;
+  border-radius: 10px;
+}
+
+.contact-section {
+    padding: 40px;
+    text-align: center;
+    background: #ffcde1;
+}
+
+.contact-section h2 {
+    font-family: edu NSW ACT Cursive, cursive;
+    text-decoration: underline 2px;
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-section .contact-intro {
+    font-family: edu NSW ACT Cursive, cursive;
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+/* Contact Form */
+.contact-section .form-container {
+    width: 400px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.contact-section label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #444;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 94.5%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.3s ease;
+}
+
+.contact-section input:focus,
+.contact-section textarea:focus {
+    border: 2px solid bisque;
+}
+
+.contact-section .btn {
+    width: 100%;
+    padding: 12px;
+    background: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-section .btn:hover {
+    background: #574bdb;
+}
+
+/* Contact Details */
+.contact-details {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.contact-details h3 {
+    margin-top: 20px;
+    color: #333;
+}
+
+.contact-details p {
+    color: #555;
+    margin: 5px 0;
+}
+
+/*--------------------------------------About us--------------------------------------*/
+
+.why-choose-section h2 {
+  font-family: edu NSW ACT Cursive, cursive;
+  text-decoration: underline 2px;
+}
+
+.aboutbase {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffcde19b;
+}
+
+.about-description {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  color: #444;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: auto;
+}
+
+/*--------------------------------------Login Page--------------------------------------*/
+
+.highlight-section h2{
+  font-family: edu NSW ACT Cursive, cursive;
+  text-decoration: underline 2px;
+}
+
+.loginbase {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffcde19b;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: auto;
+  text-align: left;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-container label {
+  font-size: 18px;
+  font-family: "Edu NSW ACT Cursive", cursive;
+  color: #444;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(255, 192, 203, 0.746);
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Edu NSW ACT Cursive", cursive;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-container button:hover {
+  background-color: #ffb6c1;
+}
+
+/*--------------------------------------Registration Page--------------------------------------*/
+
+.registerbase{
+  margin: auto;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffcde19b;
+  border: 3px solid #333;
+  border-radius: 10px;
+  background-color: bisque;
+}
+.form-container {
+  width: 350px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.form-container h2 {
+  font-family: edu NSW ACT Cursive, cursive;
+  text-decoration: underline 2px;
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+.form-container label {
+  display: block;
+  text-align: left;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #444;
+}
+
+.form-container input {
+  width: 94.5%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.form-container input:focus {
+  border: 2px solid bisque;
+}
+
+.form-container .btn {
+  width: 101%;
+  padding: 10px;
+  background: rgba(255, 228, 196, 0.573);
+  color: #3333339b;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-container .btn:hover {
+  background: rgb(255, 228, 196);
+  color: #333;
+}
+
+.form-container p {
+  font-family: edu NSW ACT Cursive, cursive;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.form-container a {
+  font-family: edu NSW ACT Cursive, cursive;
+  color: #6c63ff;
+  text-decoration: none;
+}
+
+.form-container a:hover {
+  text-decoration: underline;
+}
+
+/*--------------------------------------Products Page--------------------------------------*/
+
+.productsbase {
+    margin: 0;
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #ffe6f0;
+}
+
+.products-section {
+    padding: 60px 40px;
+    text-align: center;
+    background: #fff0f5;
+    font-family: edu NSW ACT Cursive, cursive;
+}
+
+.products-section h2 {
+    font-family: edu NSW ACT Cursive, cursive;
+    text-decoration: underline 2px;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.products-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+/* Search bar */
+.products-search {
+  display:flex;
+  justify-content:center;
+  margin-bottom: 18px;
+}
+.search-input {
+  width: 380px;
+  max-width: 90%;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 2px solid #e9f9f9;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  outline: none;
+  font-size: 16px;
+}
+.search-suggestions {
+  position: absolute;
+  background: white;
+  width: 380px;
+  max-width: 90%;
+  margin-top: 6px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  z-index: 1500;
+  list-style:none;
+  padding:8px 0;
+}
+.search-suggestions li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.search-suggestions li:hover { background:#f1f7f7; }
+
+/* Contact form file input */
+.file-input-label {
+  display:block;
+  margin-top:10px;
+  padding:10px;
+  border:2px dashed #ddd;
+  border-radius:8px;
+  text-align:center;
+  cursor:pointer;
+  color:#666;
+}
+.file-input-label input { display:none; }
+.file-preview { margin-top:10px; display:flex; gap:8px; align-items:center; }
+.file-preview img { max-width:120px; max-height:90px; border-radius:6px; box-shadow:0 4px 10px rgba(0,0,0,0.08); }
+
+/* Rating form in cart */
+.cart-rating-form { max-height:0; overflow:hidden; transition: max-height 240ms ease, opacity 180ms ease; opacity:0; padding:0 8px; }
+.cart-rating-form.visible { max-height:260px; opacity:1; padding:10px 8px; }
+.cart-item { position:relative; }
+
+/* Cart button styles */
+.cart-actions .btn,
+.cart-open-rate,
+.cart-rating-form .btn {
+  background: #ffb6c1;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 140ms ease, box-shadow 140ms ease, background 140ms ease;
+}
+.cart-actions .btn:hover,
+.cart-open-rate:hover,
+.cart-rating-form .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.cart-open-rate { margin-top:6px; background:#7ffcf9; color:#222; border:2px solid #7ffcf9; }
+.cart-open-rate:hover { background:#5fece6; }
+.cart-rating-form label { display:block; margin-bottom:6px; color:#333; }
+
+.category-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+
+.filter-btn {
+    background-color: #fff;
+    color: #333;
+    padding: 10px 26px;
+    border: 2px solid #a3fffc;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    display: inline-block;
+}
+
+.filter-btn:hover {
+    background-color: #a3fffc;
+    color: #333;
+    border-color: #7ffcf9;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(163, 255, 252, 0.4);
+}
+
+.filter-btn.active {
+    background-color: #a3fffc;
+    color: #333;
+    border-color: #7ffcf9;
+    box-shadow: 0 5px 15px rgba(163, 255, 252, 0.4);
+    font-weight: 900;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 24px;
+    font-family: edu NSW ACT Cursive, cursive;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* Overlay for hover reviews on product cards */
+.product-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.7));
+    color: #fff;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    opacity: 0;
+    transition: opacity 0.18s ease;
+}
+.product-card:hover .product-overlay {
+    opacity: 1;
+}
+.overlay-heading { font-weight: bold; margin-bottom: 6px; }
+.overlay-reviews { max-height: 120px; overflow: auto; text-align: left; }
+.overlay-review-item { margin-bottom: 8px; border-bottom: 1px dashed rgba(255,255,255,0.12); padding-bottom:6px; }
+.overlay-review-item .rev-score { float: right; font-weight: bold; }
+.overlay-no-reviews { font-style: italic; color: rgba(255,255,255,0.85); }
+.overlay-actions { margin-top: 8px; display:flex; gap:8px; justify-content:center; }
+
+/* Mini cart fixed button (square) */
+.mini-cart {
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    width: 56px;
+    height: 56px;
+    background: #a3fffc;
+    color: #333;
+    padding: 0;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    z-index: 1200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  transition: transform 200ms cubic-bezier(.2,.8,.2,1), box-shadow 200ms ease, background 150ms ease;
+}
+.mini-cart .mini-cart-icon { font-size: 22px; }
+.mini-cart .mini-cart-count { position: absolute; top: -6px; right: -6px; background:#ff6b81; color:#fff; padding:3px 6px; border-radius:12px; font-weight:bold; font-size:12px; }
+
+/* cart badge in header (not shown in nav per request) */
+.cart-badge { display:none; }
+
+@media (max-width:600px) {
+    .mini-cart { right: 12px; bottom: 12px; width:48px; height:48px; }
+    .product-overlay { padding:10px; }
+}
+
+/* Hover + active states for mini cart */
+.mini-cart:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+  background: #7ffcf9;
+}
+.mini-cart:active {
+  transform: translateY(-2px) scale(0.98);
+}
+
+/* Disabled mini-cart look */
+.mini-cart.disabled {
+  opacity: 0.92;
+  background: #f0f0f0;
+  color: #666;
+  cursor: pointer;
+}
+.mini-cart.disabled .mini-cart-icon { filter: grayscale(60%); }
+.mini-cart.disabled:hover { transform: none; box-shadow: 0 4px 8px rgba(0,0,0,0.08); }
+
+.product-card p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.order-btn {
+    background: #ffb6c1;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+    background: #ff9bb3;
+}
+
+/* Generic small button used for inline actions like 'Rate' */
+.btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background: rgba(255, 228, 196, 0.6);
+  color: #333;
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 160ms ease, transform 120ms ease, box-shadow 160ms ease;
+}
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Compact rate button shown inside product overlay */
+.open-rate,
+.open-rate.btn {
+  padding: 6px 10px;
+  font-size: 14px;
+  background: rgba(163,255,252,0.95);
+  border: 2px solid #7ffcf9;
+  color: #333;
+}
+.open-rate:hover {
+  background: #7ffcf9;
+}
+
+/* Rating Styles */
+.rating-display {
+    margin: 10px 0;
+    text-align: center;
+}
+
+.stars {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.star {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.star.filled {
+    color: #ffb6c1;
+}
+
+.rating-text {
+    font-size: 14px;
+    color: #666;
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+.rating-form {
+  margin-top: 15px;
+  /* start hidden for animated reveal */
+  max-height: 0;
+  padding: 0 15px;
+  opacity: 0;
+  overflow: hidden;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid rgba(238,238,238,0);
+  transition: max-height 260ms cubic-bezier(.2,.8,.2,1), opacity 200ms ease, padding 200ms ease;
+}
+
+.rating-form.visible {
+  /* large enough to contain the form content */
+  max-height: 420px;
+  padding: 15px;
+  opacity: 1;
+  border-color: #eee;
+}
+
+.rating-stars {
+    margin-bottom: 10px;
+}
+
+.rating-stars label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+.stars-input {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.stars-input input[type="radio"] {
+    display: none;
+}
+
+.star-label {
+    font-size: 24px;
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+
+/*-------------------------------------- Footer --------------------------------------*/
+
+.footer {
+    background-color: #333;
+    width: auto;
+    color: #fff;
+    text-align: center;
+    padding: 20px 10px;
+    font-family: edu NSW ACT Cursive, cursive;
+    font-weight: bolder;
+}
+
+.footer a {
+    color: #ffb347;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.3s ease;
+}
+
+
