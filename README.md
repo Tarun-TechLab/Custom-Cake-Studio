@@ -38,25 +38,25 @@ https://customcakestudio.infinityfreeapp.com
 
 ## 🏠 Home Page
 
-![Home Page](screenshots/home.php.png)
+![Home Page](screenshots/home.png.png)
 
 ---
 
 ## 🔐 Login Page
 
-![Login Page](screenshots/login.php.png)
+![Login Page](screenshots/login.png.png)
 
 ---
 
 ## 🍰 Products Page
 
-![Products Page](screenshots/product.php.png)
+![Products Page](screenshots/product.png.png)
 
 ---
 
 ## 👨‍💼 Admin Dashboard
 
-![Admin Dashboard](screenshots/admin.php.png)
+![Admin Dashboard](screenshots/admin.png.png)
 
 ---
 
