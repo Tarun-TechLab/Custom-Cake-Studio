@@ -1,36 +1,72 @@
 # 🎂 Custom Cake Studio
 
-A responsive **PHP & MySQL** based cake ordering website developed as a college project. The application includes customer authentication, shopping cart functionality, an admin panel for product management, and a MySQL database integrated using **XAMPP**.
+<p align="center">
+  <strong>A PHP & MySQL based Custom Cake Studio website with user authentication, shopping cart functionality, an admin dashboard, and responsive design.</strong>
+</p>
 
-🌐 **Live Demo:**  
-https://customcakestudio.infinityfreeapp.com
+<p align="center">
+  <a href="https://customcakestudio.infinityfreeapp.com">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Website-success?style=for-the-badge" alt="Live Demo">
+  </a>
+  &nbsp;
+  <a href="https://github.com/Tarun-TechLab/Custom-Cake-Studio">
+    <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+  </a>
+</p>
+
+<p align="center">
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+</p>
 
 ---
 
-## ✨ Features
+# 🌐 Live Website
+
+Visit the live website here:
+
+### **https://customcakestudio.infinityfreeapp.com**
+
+---
+
+# 📖 About the Project
+
+Custom Cake Studio is a responsive web application developed using **PHP** and **MySQL**. The project allows customers to browse cakes, register an account, log in, manage a shopping cart, and contact the bakery. It also includes an **Admin Dashboard** for managing products and maintaining the website.
+
+This project was developed as part of my PHP learning journey and focuses on building a complete database-driven web application.
+
+---
+
+# ✨ Features
 
 - 👤 User Registration & Login
-- 🎂 Browse Cake Products
+- 🎂 Browse Cake Collection
 - 🛒 Shopping Cart
-- 📦 Place Orders
+- 📦 Product Management
 - 🔐 Admin Dashboard
-- ➕ Add, Edit & Delete Products
 - 🖼️ Product Image Upload
-- 📱 Responsive Design
+- 📱 Responsive Interface
 - 🗄️ MySQL Database Integration
+- 📩 Contact Form
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-| Technology | Used |
-|------------|------|
-| HTML5 | ✅ |
-| CSS3 | ✅ |
-| JavaScript | ✅ |
-| PHP | ✅ |
-| MySQL | ✅ |
-| XAMPP | ✅ |
+| Technology | Purpose |
+|------------|---------|
+| PHP | Backend Development |
+| MySQL | Database |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript | Client-side Functionality |
+| XAMPP | Local Development Environment |
+| InfinityFree | Live Hosting |
 
 ---
 
@@ -42,15 +78,15 @@ https://customcakestudio.infinityfreeapp.com
 
 ---
 
-## 🔐 Login Page
-
-![Login Page](screenshots/login.png.png)
-
----
-
 ## 🍰 Products Page
 
 ![Products Page](screenshots/product.png.png)
+
+---
+
+## 🔐 Login Page
+
+![Login Page](screenshots/login.png.png)
 
 ---
 
@@ -62,39 +98,47 @@ https://customcakestudio.infinityfreeapp.com
 
 # ⚙️ Installation
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Tarun-TechLab/Custom-Cake-Studio.git
 ```
 
-### 2. Move the project
+---
 
-Copy the project folder into:
+### 2. Move the Project
+
+Copy the project folder into your **XAMPP htdocs** directory.
+
+Example:
 
 ```
-xampp/htdocs/
+xampp/htdocs/CCS
 ```
 
-### 3. Import the database
+---
 
-Open **phpMyAdmin**
+### 3. Import the Database
 
-Create a database named
+Open **phpMyAdmin**.
+
+Create a database named:
 
 ```
 custom_cake_studio
 ```
 
-Import
+Import:
 
 ```
 db/custom_cake_studio.sql
 ```
 
-### 4. Configure Database
+---
 
-Open
+### 4. Configure the Database
+
+Open:
 
 ```
 db/config.php
@@ -109,10 +153,14 @@ define('DB_PASS', '');
 define('DB_NAME', 'custom_cake_studio');
 ```
 
-### 5. Run the project
+---
+
+### 5. Run the Project
+
+Open your browser and visit:
 
 ```
-http://localhost/Custom-Cake-Studio/
+http://localhost/CCS/
 ```
 
 ---
@@ -120,7 +168,7 @@ http://localhost/Custom-Cake-Studio/
 # 📂 Project Structure
 
 ```
-Custom-Cake-Studio
+Custom-Cake-Studio/
 │
 ├── admin/
 ├── db/
@@ -135,6 +183,13 @@ Custom-Cake-Studio
 ├── cart.php
 ├── login page.php
 ├── registration page.php
+├── contact us page.php
+├── gallery page.php
+├── about us page.php
+├── header.php
+├── footer.php
+├── script.js
+├── style.css
 └── README.md
 ```
 
@@ -142,29 +197,36 @@ Custom-Cake-Studio
 
 # 🚀 Future Improvements
 
-- Online Payment Gateway
-- Order Tracking
-- Email Notifications
-- Customer Reviews
-- Wishlist
-- Coupon System
-- Dark Mode
+- 💳 Online Payment Gateway
+- 📦 Order Tracking
+- ⭐ Customer Reviews & Ratings
+- ❤️ Wishlist
+- 🎟️ Coupon & Discount System
+- 📧 Email Notifications
+- 🌙 Dark Mode
 
 ---
 
-# 👨‍💻 Author
+# 👨‍💻 Developer
 
 **Tarun Sinha**
 
-GitHub:
+### GitHub
+
 https://github.com/Tarun-TechLab
 
-LinkedIn:
+### LinkedIn
+
 https://www.linkedin.com/in/sinhatarun2006/
 
-Instagram:
-https://www.instagram.com/_tarunsinha_
+### Instagram
+
+https://www.instagram.com/_tarunsinha_/
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a Star!
+# ⭐ Support
+
+If you like this project, consider giving it a **⭐ Star** on GitHub.
+
+It helps support my work and motivates me to build more projects.
