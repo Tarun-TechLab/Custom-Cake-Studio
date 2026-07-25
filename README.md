@@ -1,35 +1,26 @@
 # 🎂 Custom Cake Studio
 
 <p align="center">
-<strong>
-A PHP & MySQL based Custom Cake Studio website with user authentication, shopping cart functionality, an admin dashboard, and responsive design.
-</strong>
+  <b>A PHP & MySQL based Custom Cake Studio website with user authentication, shopping cart functionality, an admin dashboard, and responsive design.</b>
 </p>
 
 <p align="center">
-<a href="https://customcakestudio.infinityfreeapp.com">
-<img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Website-success?style=for-the-badge" />
+
+<a href="http://localhost/CCS/">
+<img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Website-32CD32?style=for-the-badge" />
 </a>
 
 <a href="https://github.com/Tarun-TechLab/Custom-Cake-Studio">
 <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br><br>
-
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 
 </p>
-
----
 
 # 🌐 Live Website
 
