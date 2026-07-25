@@ -1,91 +1,90 @@
 # 🎂 Custom Cake Studio
 
-A PHP & MySQL based Custom Cake Studio website developed as my **3rd Semester BCA PHP Project**. The project allows users to browse cakes, register/login, manage a shopping cart, and contact the bakery, while providing an admin panel for managing the website.
+A responsive **PHP & MySQL** based cake ordering website developed as a college project. The application includes customer authentication, shopping cart functionality, an admin panel for product management, and a MySQL database integrated using **XAMPP**.
 
-## 🌐 Live Demo
-
-🔗 https://customcakestudio.infinityfreeapp.com
-
----
-
-## 📖 Project Overview
-
-Custom Cake Studio is a dynamic web application built using PHP and MySQL. It demonstrates fundamental web development concepts such as user authentication, database connectivity, session management, CRUD operations, and responsive web design.
-
-This project was developed as part of my PHP coursework to gain practical experience in building database-driven web applications.
+🌐 **Live Demo:**  
+https://customcakestudio.infinityfreeapp.com
 
 ---
 
 ## ✨ Features
 
-- 🎂 Browse Cake Collection
 - 👤 User Registration & Login
+- 🎂 Browse Cake Products
 - 🛒 Shopping Cart
-- ⭐ Cake Ratings
-- 📩 Contact Form
-- 🔒 Session Management
-- 👨‍💼 Admin Panel
-- 💾 MySQL Database Integration
-- 📱 Responsive Layout
+- 📦 Place Orders
+- 🔐 Admin Dashboard
+- ➕ Add, Edit & Delete Products
+- 🖼️ Product Image Upload
+- 📱 Responsive Design
+- 🗄️ MySQL Database Integration
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| PHP | Backend Development |
-| MySQL | Database |
-| HTML5 | Page Structure |
-| CSS3 | Styling |
-| JavaScript | Client-side Interactions |
-| XAMPP | Local Development |
-| InfinityFree | Live Hosting |
-| Git & GitHub | Version Control |
+| Technology | Used |
+|------------|------|
+| HTML5 | ✅ |
+| CSS3 | ✅ |
+| JavaScript | ✅ |
+| PHP | ✅ |
+| MySQL | ✅ |
+| XAMPP | ✅ |
 
 ---
 
-## 📂 Project Structure
+# 📸 Screenshots
 
-```
-Custom-Cake-Studio/
-│
-├── admin/
-├── db/
-├── gallery/
-├── home/
-├── uploads/
-│
-├── home.php
-├── products.php
-├── cart.php
-├── login page.php
-├── registration page.php
-├── contact us page.php
-├── gallery page.php
-├── about us page.php
-├── header.php
-├── footer.php
-├── style.css
-├── script.js
-└── README.md
-```
+## 🏠 Home Page
+
+![Home Page](screenshots/home.php.png)
 
 ---
 
-## 🚀 Installation
+## 🔐 Login Page
 
-### 1. Clone the Repository
+![Login Page](screenshots/login.php.png)
+
+---
+
+## 🍰 Products Page
+
+![Products Page](screenshots/product.php.png)
+
+---
+
+## 👨‍💼 Admin Dashboard
+
+![Admin Dashboard](screenshots/admin.php.png)
+
+---
+
+# ⚙️ Installation
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Tarun-TechLab/Custom-Cake-Studio.git
 ```
 
-### 2. Move Project
+### 2. Move the project
 
-Place the project inside your XAMPP **htdocs** folder.
+Copy the project folder into:
 
-### 3. Import Database
+```
+xampp/htdocs/
+```
+
+### 3. Import the database
+
+Open **phpMyAdmin**
+
+Create a database named
+
+```
+custom_cake_studio
+```
 
 Import
 
@@ -93,19 +92,15 @@ Import
 db/custom_cake_studio.sql
 ```
 
-using phpMyAdmin.
-
 ### 4. Configure Database
 
-Update
+Open
 
 ```
 db/config.php
 ```
 
-with your local database credentials.
-
-Example:
+Use the default XAMPP configuration.
 
 ```php
 define('DB_HOST', 'localhost');
@@ -114,14 +109,7 @@ define('DB_PASS', '');
 define('DB_NAME', 'custom_cake_studio');
 ```
 
-### 5. Start XAMPP
-
-Start:
-
-- Apache
-- MySQL
-
-### 6. Run the Website
+### 5. Run the project
 
 ```
 http://localhost/Custom-Cake-Studio/
@@ -129,63 +117,42 @@ http://localhost/Custom-Cake-Studio/
 
 ---
 
-## 📸 Screenshots
+# 📂 Project Structure
 
-
-### Home Page
-
-![Home Page]
-<img width="1580" height="729" alt="image" src="https://github.com/user-attachments/assets/044aefcd-52d8-4129-b15e-becd83d2a592" />
-
-
-### Products Page
-
-![Products]
-<img width="1583" height="714" alt="image" src="https://github.com/user-attachments/assets/cc11903a-12ec-4908-94df-0798b1409268" />
-
-
-### Login Page
-
-![Login]
-<img width="1583" height="728" alt="image" src="https://github.com/user-attachments/assets/28b8cafb-8c19-4085-a45e-397f4931e9ca" />
-
-
-### Admin Panel
-
-![Admin]
-<img width="1583" height="727" alt="image" src="https://github.com/user-attachments/assets/92851f0d-3911-4988-923a-077e874c97e3" />
-
+```
+Custom-Cake-Studio
+│
+├── admin/
+├── db/
+├── gallery/
+├── home/
+├── screenshots/
+├── uploads/
+│
+├── index.php
+├── home.php
+├── products.php
+├── cart.php
+├── login page.php
+├── registration page.php
+└── README.md
+```
 
 ---
 
-## 🎓 Academic Information
+# 🚀 Future Improvements
 
-**Course:** Bachelor of Computer Applications (BCA)
-
-**Semester:** 3
-
-**Subject:** PHP
-
-**Project:** Custom Cake Studio
-
----
-
-## 🎯 Learning Outcomes
-
-Through this project, I learned:
-
-- PHP Programming
-- CRUD Operations
-- MySQL Database Connectivity
-- Session Handling
-- Form Validation
-- Responsive Web Design
-- Git & GitHub Basics
-- Deploying PHP Projects Online
+- Online Payment Gateway
+- Order Tracking
+- Email Notifications
+- Customer Reviews
+- Wishlist
+- Coupon System
+- Dark Mode
 
 ---
 
-## 👨‍💻 Developer
+# 👨‍💻 Author
 
 **Tarun Sinha**
 
@@ -195,8 +162,9 @@ https://github.com/Tarun-TechLab
 LinkedIn:
 https://www.linkedin.com/in/sinhatarun2006/
 
+Instagram:
+https://www.instagram.com/_tarunsinha_
+
 ---
 
-## 📄 License
-
-This project was created for educational purposes as part of my BCA coursework.
+## ⭐ If you found this project useful, consider giving it a Star!
