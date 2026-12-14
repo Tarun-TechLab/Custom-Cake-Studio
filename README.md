@@ -30,7 +30,7 @@ Visit the live website here:
 
 Custom Cake Studio is a responsive web application developed using **PHP** and **MySQL**. The project allows customers to browse cakes, register an account, log in, manage a shopping cart, and contact the bakery. It also includes an **Admin Dashboard** for managing products and maintaining the website.
 
-This project was developed as part of my PHP learning journey and focuses on building a complete database-driven web application.
+This project was developed as a group project during our PHP learning journey and focuses on building a complete database-driven web application.
 
 ---
 
@@ -199,21 +199,15 @@ Custom-Cake-Studio/
 
 ---
 
-# 👨‍💻 Developer
+# 👥 Team
 
-**Tarun Sinha**
+Custom Cake Studio was built as a group project by:
 
-### GitHub
-
-https://github.com/Tarun-TechLab
-
-### LinkedIn
-
-https://www.linkedin.com/in/sinhatarun2006/
-
-### Instagram
-
-https://www.instagram.com/_tarunsinha_/
+| Member | GitHub | Links |
+|--------|--------|-------|
+| **Tarun Sinha** | [Tarun-TechLab](https://github.com/Tarun-TechLab) | [LinkedIn](https://www.linkedin.com/in/sinhatarun2006/) · [Instagram](https://www.instagram.com/_tarunsinha_/) |
+| **Umang Bakraniya** | [ubakraniya664-spec](https://github.com/ubakraniya664-spec) | Repository: [The Cake Atelier](https://github.com/ubakraniya664-spec/The-Cake-Atelier) |
+| **Trusha Garnara** | — | — |
 
 ---
 
