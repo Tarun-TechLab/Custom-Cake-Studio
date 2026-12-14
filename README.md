@@ -207,7 +207,7 @@ Custom Cake Studio was built as a group project by:
 |--------|--------|-------|
 | **Tarun Sinha** | [Tarun-TechLab](https://github.com/Tarun-TechLab) | [LinkedIn](https://www.linkedin.com/in/sinhatarun2006/) · [Instagram](https://www.instagram.com/_tarunsinha_/) |
 | **Umang Bakraniya** | [ubakraniya664-spec](https://github.com/ubakraniya664-spec) | Repository: [The Cake Atelier](https://github.com/ubakraniya664-spec/The-Cake-Atelier) |
-| **Trusha Garnara** | — | — |
+| **Trusha Garnara** | [tgarnara263-bot](https://github.com/tgarnara263-bot) | — |
 
 ---
 
